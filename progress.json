@@ -1,9 +1,44 @@
 {
-  "generated": "2026-11-24 04:39",
-  "total": 734,
-  "done": 734,
-  "remaining": 0,
+  "generated": "2026-12-01 04:21",
+  "total": 739,
+  "done": 738,
+  "remaining": 1,
   "episodes": [
+    {
+      "title": "The Reliability of the Bible: The Resurrection (Pastor Tito Lyro)",
+      "date": "2026-11-29",
+      "feed": "Lessons",
+      "link": "https://soundcloud.com/user-732503870/the-reliability-of-the-bible-3",
+      "done": true
+    },
+    {
+      "title": "Things to Remember (Pastor Tito Lyro)",
+      "date": "2026-11-29",
+      "feed": "Sermons",
+      "link": "https://soundcloud.com/olympiabp/things-to-remember-pastor-tito",
+      "done": true
+    },
+    {
+      "title": "2 Corinthians 12:14-21: Loving People (Pastor Tito Lyro)",
+      "date": "2026-11-29",
+      "feed": "Sermons",
+      "link": "https://soundcloud.com/olympiabp/2-corinthians-12-14-21-loving",
+      "done": true
+    },
+    {
+      "title": "2 Corinthians 12: The Sign of an Apostle (Pastor Tito Lyro)",
+      "date": "2026-11-29",
+      "feed": "Sermons",
+      "link": "https://soundcloud.com/olympiabp/2-corinthians-12-the-sign-of",
+      "done": true
+    },
+    {
+      "title": "2 Corinthians 12:7-10:The Thorn in the Flesh (Pastor Tito Lyro)",
+      "date": "2026-11-29",
+      "feed": "Sermons",
+      "link": "https://soundcloud.com/olympiabp/2-corinthians-12-7-10-the",
+      "done": false
+    },
     {
       "title": "The Reliability of the Bible: Prophecy Fulfilled (Pastor Tito Lyro)",
       "date": "2026-11-22",
