@@ -11,8 +11,8 @@
 const BIBLE_BOOKS = [
   'Genesis','Exodus','Leviticus','Numbers','Deuteronomy','Joshua','Judges','Ruth',
   '1 Samuel','2 Samuel','1 Kings','2 Kings','1 Chronicles','2 Chronicles',
-  'Ezra','Nehemiah','Esther','Job','Psalms','Psalm','Proverbs','Ecclesiastes',
-  'Song of Solomon','Song of Songs','Isaiah','Jeremiah','Lamentations','Ezekiel',
+  'Ezra','Nehemiah','Esther','Job','Psalms','Proverbs','Ecclesiastes',
+  'Song of Solomon','Isaiah','Jeremiah','Lamentations','Ezekiel',
   'Daniel','Hosea','Joel','Amos','Obadiah','Jonah','Micah','Nahum','Habakkuk',
   'Zephaniah','Haggai','Zechariah','Malachi',
   'Matthew','Mark','Luke','John','Acts','Romans',
@@ -22,9 +22,78 @@ const BIBLE_BOOKS = [
   '1 John','2 John','3 John','Jude','Revelation'
 ];
 
+// Citation forms and abbreviations that are one book in the filters.
+// "Psalm 23" stays the citation; the book is Psalms. "Is" is only the
+// abbreviation, never the English word "is". Song of Solomon is canonical.
+// Confessions are not in this map, so they stay out of the Bible-book filter.
+const BOOK_ALIASES = {
+  'psalm': 'Psalms',
+  'psalms': 'Psalms',
+  'ps': 'Psalms',
+  'song of songs': 'Song of Solomon',
+  '1 cor': '1 Corinthians',
+  '2 cor': '2 Corinthians',
+  '1 tim': '1 Timothy',
+  '1 pet': '1 Peter',
+  '1 thess': '1 Thessalonians',
+  '2 pet': '2 Peter',
+  '2 thess': '2 Thessalonians',
+  'matt': 'Matthew',
+  'eph': 'Ephesians',
+  'rom': 'Romans',
+  'phil': 'Philippians',
+  'prov': 'Proverbs',
+  'gen': 'Genesis',
+  'heb': 'Hebrews',
+  'lev': 'Leviticus',
+  'col': 'Colossians',
+  'deut': 'Deuteronomy',
+  'ezek': 'Ezekiel',
+  'gal': 'Galatians',
+  'lam': 'Lamentations',
+  'num': 'Numbers',
+  'rev': 'Revelation'
+};
+
+function extractedBook(value) {
+  return String(value || '').replace(/[:\s]\d.*$/, '').trim();
+}
+
+function canonicalBibleBook(value) {
+  const name = extractedBook(value);
+  if (!name) return null;
+  if (name === 'Is') return 'Isaiah';
+  if (name.toLowerCase() === 'is') return null;
+  const alias = BOOK_ALIASES[name.toLowerCase()];
+  if (alias) return alias;
+  const exact = BIBLE_BOOKS.find(b => b.toLowerCase() === name.toLowerCase());
+  return exact || null;
+}
+
+// A topic that is a Bible book or a chapter label. "Lament", "Psalmody",
+// and "John Calvin" stay topics.
+function isBibleBookTopic(tag) {
+  const extracted = extractedBook(tag);
+  const book = canonicalBibleBook(extracted);
+  if (!book) return false;
+  if (extracted.toLowerCase() === book.toLowerCase() || String(tag).toLowerCase() === book.toLowerCase()) {
+    return true;
+  }
+  return /^[:\s]\d/.test(String(tag).slice(extracted.length));
+}
+
+function preferredTopicLabel(labels) {
+  const titled = [...labels.keys()].filter(label => /^[A-Z]/.test(label));
+  const pool = titled.length ? titled : [...labels.keys()];
+  pool.sort((a, b) => (labels.get(b) - labels.get(a)) || a.localeCompare(b));
+  return pool[0];
+}
+
 function bookOrder(ref) {
-  const name = ref.replace(/\s+\d.*$/, '').trim();
-  const idx = BIBLE_BOOKS.findIndex(b => name.toLowerCase().startsWith(b.toLowerCase()) || b.toLowerCase().startsWith(name.toLowerCase()));
+  const canonical = canonicalBibleBook(ref);
+  const name = (canonical || String(ref || '').replace(/\s+\d.*$/, '').trim()).toLowerCase();
+  if (!name) return 999;
+  const idx = BIBLE_BOOKS.findIndex(b => b.toLowerCase() === name);
   return idx === -1 ? 999 : idx;
 }
 
@@ -61,9 +130,12 @@ function searchLessons(query, filters) {
   // Apply filters
   if (filters.speaker) results = results.filter(r => r.lesson.speaker === filters.speaker);
   if (filters.series)  results = results.filter(r => r.lesson.series  === filters.series);
-  if (filters.tag)     results = results.filter(r => (r.lesson.tags||[]).some(t => t.tag === filters.tag));
+  if (filters.tag) {
+    const want = filters.tag.toLowerCase();
+    results = results.filter(r => (r.lesson.tags||[]).some(t => (t.tag || '').toLowerCase() === want));
+  }
   if (filters.book)    results = results.filter(r =>
-    (r.lesson.scripture_references||[]).some(s => s.reference.startsWith(filters.book + ' ') || s.reference.startsWith(filters.book + ':'))
+    (r.lesson.scripture_references||[]).some(s => canonicalBibleBook(s.reference) === filters.book)
   );
   if (filters.dateFrom) results = results.filter(r => (r.lesson.date || '') >= filters.dateFrom);
   if (filters.dateTo)   results = results.filter(r => (r.lesson.date || '') <= filters.dateTo);
@@ -140,14 +212,38 @@ function initIndexPage() {
   // Populate filter dropdowns
   const speakers = [...new Set(lessons.map(l => l.speaker).filter(Boolean))].sort();
   const series   = [...new Set(lessons.map(l => l.series).filter(Boolean))].sort((a,b)=>a.localeCompare(b,undefined,{sensitivity:'base'}));
-  // Only show topics that appear on 5+ lessons (keeps the filter useful)
-  const tagCounts = {};
-  lessons.forEach(l => (l.tags||[]).forEach(t => { tagCounts[t.tag] = (tagCounts[t.tag]||0)+1; }));
-  const tags = Object.entries(tagCounts)
-    .filter(([tag, n]) => n >= 5 && bookOrder(tag) === 999)
-    .sort((a,b) => a[0].localeCompare(b[0], undefined, {sensitivity:'base'}))
-    .map(([tag]) => tag);
-  const books    = [...new Set(lessons.flatMap(l => (l.scripture_references||[]).map(r => r.reference.replace(/[:\s]\d.*$/, '').trim())))].filter(b => bookOrder(b) !== 999).sort((a,b)=>bookOrder(a)-bookOrder(b));
+  // Topics on 5+ lessons. Case variants are one option. Bible books and
+  // chapter labels are left to the book filter; "Lament" is still a topic.
+  const topicCounts = new Map();
+  lessons.forEach(lesson => {
+    const seen = new Set();
+    (lesson.tags || []).forEach(item => {
+      const tag = item && item.tag;
+      if (!tag || isBibleBookTopic(tag)) return;
+      const key = tag.toLowerCase();
+      if (seen.has(key)) return;
+      seen.add(key);
+      let entry = topicCounts.get(key);
+      if (!entry) {
+        entry = { n: 0, labels: new Map() };
+        topicCounts.set(key, entry);
+      }
+      entry.n += 1;
+      entry.labels.set(tag, (entry.labels.get(tag) || 0) + 1);
+    });
+  });
+  const tags = [...topicCounts.values()]
+    .filter(entry => entry.n >= 5)
+    .map(entry => preferredTopicLabel(entry.labels))
+    .sort((a, b) => a.localeCompare(b, undefined, { sensitivity: 'base' }));
+  const bookSet = new Set();
+  lessons.forEach(lesson => {
+    (lesson.scripture_references || []).forEach(item => {
+      const book = canonicalBibleBook(item && item.reference);
+      if (book) bookSet.add(book);
+    });
+  });
+  const books = [...bookSet].sort((a, b) => bookOrder(a) - bookOrder(b));
 
   populateSelect('speaker-select', speakers);
   populateSelect('series-select',  series);
@@ -222,7 +318,8 @@ function initScripturePage() {
   // Group by book in canonical order
   const bookGroups = {};
   Object.entries(refMap).forEach(([ref, data]) => {
-    const book = ref.replace(/\s+[\d:,\-–]+.*$/, '').replace(/\s+\d+$/, '').trim();
+    const raw = ref.replace(/\s+[\d:,\-–]+.*$/, '').replace(/\s+\d+$/, '').trim();
+    const book = canonicalBibleBook(raw) || raw;
     if (!bookGroups[book]) bookGroups[book] = [];
     bookGroups[book].push({ ref, ...data });
   });
@@ -372,12 +469,13 @@ function initSeriesPage() {
       const re = new RegExp('\\b' + book.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i');
       if (re.test(name)) return book;
     }
-    // Count scripture refs by book
+    if (/\bPsalm\b/i.test(name)) return 'Psalms';
+    if (/\bSong of Songs\b/i.test(name)) return 'Song of Solomon';
+    // Count scripture refs by canonical book
     const counts = {};
     refs.forEach(ref => {
-      const book = ref.replace(/\s+\d.*$/, '').trim();
-      const ord = bookOrder(book);
-      if (ord !== 999) counts[book] = (counts[book] || 0) + 1;
+      const book = canonicalBibleBook(ref);
+      if (book) counts[book] = (counts[book] || 0) + 1;
     });
     const sorted = Object.entries(counts).sort((a, b) =>
       b[1] !== a[1] ? b[1] - a[1] : bookOrder(a[0]) - bookOrder(b[0])
