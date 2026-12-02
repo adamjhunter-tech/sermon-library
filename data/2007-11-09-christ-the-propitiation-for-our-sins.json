@@ -12,10 +12,6 @@
   ],
   "tags": [
     {
-      "tag": "Propitiation",
-      "source": "detected"
-    },
-    {
       "tag": "Atonement",
       "source": "detected"
     },
@@ -25,10 +21,6 @@
     },
     {
       "tag": "Justification",
-      "source": "detected"
-    },
-    {
-      "tag": "Substitution",
       "source": "detected"
     }
   ],

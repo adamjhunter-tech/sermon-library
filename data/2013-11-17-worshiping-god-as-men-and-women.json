@@ -12,11 +12,7 @@
   ],
   "tags": [
     {
-      "tag": "Biblical Masculinity",
-      "source": "detected"
-    },
-    {
-      "tag": "Biblical Femininity",
+      "tag": "Gender Roles",
       "source": "detected"
     },
     {
@@ -25,10 +21,6 @@
     },
     {
       "tag": "Worship",
-      "source": "detected"
-    },
-    {
-      "tag": "Gender Roles",
       "source": "detected"
     }
   ],
