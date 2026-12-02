@@ -12,15 +12,15 @@
   ],
   "tags": [
     {
-      "tag": "Divine Judgment",
+      "tag": "Judgment",
       "source": "detected"
     },
     {
-      "tag": "idolatry",
+      "tag": "Idolatry",
       "source": "detected"
     },
     {
-      "tag": "God's Mercy",
+      "tag": "Mercy",
       "source": "detected"
     },
     {
@@ -32,7 +32,7 @@
       "source": "detected"
     },
     {
-      "tag": "repentance",
+      "tag": "Repentance",
       "source": "detected"
     }
   ],

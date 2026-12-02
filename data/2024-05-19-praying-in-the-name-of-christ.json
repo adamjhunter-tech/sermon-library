@@ -12,7 +12,7 @@
   ],
   "tags": [
     {
-      "tag": "prayer",
+      "tag": "Prayer",
       "source": "detected"
     },
     {
@@ -20,15 +20,15 @@
       "source": "detected"
     },
     {
-      "tag": "Confidence in God",
+      "tag": "Trust in God",
       "source": "detected"
     },
     {
-      "tag": "obedience",
+      "tag": "Obedience",
       "source": "detected"
     },
     {
-      "tag": "mercy",
+      "tag": "Mercy",
       "source": "detected"
     },
     {

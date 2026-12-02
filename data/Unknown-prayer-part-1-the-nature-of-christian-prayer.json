@@ -107,7 +107,7 @@
   ],
   "tags": [
     {
-      "tag": "prayer",
+      "tag": "Prayer",
       "source": "detected"
     },
     {
@@ -119,7 +119,7 @@
       "source": "detected"
     },
     {
-      "tag": "regeneration",
+      "tag": "Regeneration",
       "source": "detected"
     }
   ],

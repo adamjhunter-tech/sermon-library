@@ -12,7 +12,7 @@
   ],
   "tags": [
     {
-      "tag": "Imago Dei",
+      "tag": "Image of God",
       "source": "detected"
     },
     {
@@ -21,14 +21,6 @@
     },
     {
       "tag": "Human Dignity",
-      "source": "detected"
-    },
-    {
-      "tag": "Genesis",
-      "source": "detected"
-    },
-    {
-      "tag": "Theology of Creation",
       "source": "detected"
     }
   ],

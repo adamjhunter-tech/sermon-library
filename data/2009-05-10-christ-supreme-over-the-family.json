@@ -16,7 +16,7 @@
       "source": "detected"
     },
     {
-      "tag": "Parental Responsibility",
+      "tag": "Parenting",
       "source": "detected"
     },
     {
@@ -25,10 +25,6 @@
     },
     {
       "tag": "Marriage Covenant",
-      "source": "detected"
-    },
-    {
-      "tag": "Child Discipline",
       "source": "detected"
     }
   ],

@@ -12,23 +12,19 @@
   ],
   "tags": [
     {
-      "tag": "Divine Will",
+      "tag": "Will of God",
       "source": "detected"
     },
     {
-      "tag": "Biblical Discernment",
+      "tag": "Discernment",
       "source": "detected"
     },
     {
-      "tag": "Scriptural Authority",
+      "tag": "Biblical Authority",
       "source": "detected"
     },
     {
       "tag": "Heart Deceitfulness",
-      "source": "detected"
-    },
-    {
-      "tag": "Nehemiah",
       "source": "detected"
     }
   ],

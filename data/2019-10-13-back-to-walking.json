@@ -12,7 +12,7 @@
   ],
   "tags": [
     {
-      "tag": "Christian Identity",
+      "tag": "Identity in Christ",
       "source": "detected"
     },
     {
@@ -25,10 +25,6 @@
     },
     {
       "tag": "Sanctification",
-      "source": "detected"
-    },
-    {
-      "tag": "Ephesians",
       "source": "detected"
     }
   ],

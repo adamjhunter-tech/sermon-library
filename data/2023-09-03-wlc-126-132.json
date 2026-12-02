@@ -17,11 +17,11 @@
       "source": "detected"
     },
     {
-      "tag": "obedience",
+      "tag": "Obedience",
       "source": "detected"
     },
     {
-      "tag": "government",
+      "tag": "Government",
       "source": "detected"
     },
     {
@@ -31,7 +31,7 @@
   ],
   "scripture_references": [
     {
-      "reference": "1 Tim 2:1-2",
+      "reference": "1 Timothy 2:1-2",
       "type": "referenced",
       "source": "detected"
     },
@@ -62,7 +62,7 @@
         "Bearing with their infirmities and covering them in love"
       ],
       "scripture": [
-        "1 Tim 2:1-2"
+        "1 Timothy 2:1-2"
       ]
     },
     {
@@ -104,7 +104,7 @@
         "Putting the needs of others above one's own (Philippians 2)"
       ],
       "scripture": [
-        "Phil 2"
+        "Philippians 2"
       ]
     }
   ],

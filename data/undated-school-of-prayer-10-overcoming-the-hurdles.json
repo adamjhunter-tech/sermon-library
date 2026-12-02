@@ -13,27 +13,27 @@
   "soundcloud_url": null,
   "tags": [
     {
-      "tag": "prayer",
+      "tag": "Prayer",
       "source": "detected"
     },
     {
-      "tag": "love",
+      "tag": "Love",
       "source": "detected"
     },
     {
-      "tag": "discernment",
+      "tag": "Discernment",
       "source": "detected"
     },
     {
-      "tag": "sanctification",
+      "tag": "Sanctification",
       "source": "detected"
     },
     {
-      "tag": "idolatry",
+      "tag": "Idolatry",
       "source": "detected"
     },
     {
-      "tag": "eschatology",
+      "tag": "Eschatology",
       "source": "detected"
     }
   ],

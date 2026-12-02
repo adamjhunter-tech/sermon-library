@@ -69,7 +69,7 @@
       ],
       "scripture": [
         "Romans 13",
-        "Westminster Confession 23"
+        "Westminster Confession of Faith 23"
       ]
     },
     {
@@ -125,19 +125,19 @@
   ],
   "tags": [
     {
-      "tag": "government",
+      "tag": "Government",
       "source": "detected"
     },
     {
-      "tag": "cultural engagement",
+      "tag": "Cultural Engagement",
       "source": "detected"
     },
     {
-      "tag": "church",
+      "tag": "Church",
       "source": "detected"
     },
     {
-      "tag": "discernment",
+      "tag": "Discernment",
       "source": "detected"
     }
   ],
@@ -178,7 +178,7 @@
       "source": "detected"
     },
     {
-      "reference": "Westminster Confession 23",
+      "reference": "Westminster Confession of Faith 23",
       "type": "referenced",
       "source": "detected"
     },

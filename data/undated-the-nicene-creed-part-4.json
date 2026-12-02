@@ -17,15 +17,15 @@
       "source": "detected"
     },
     {
-      "tag": "church",
+      "tag": "Church",
       "source": "detected"
     },
     {
-      "tag": "baptism",
+      "tag": "Baptism",
       "source": "detected"
     },
     {
-      "tag": "resurrection",
+      "tag": "Resurrection",
       "source": "detected"
     }
   ],

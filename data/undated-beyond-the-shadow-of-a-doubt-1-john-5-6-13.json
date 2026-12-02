@@ -13,19 +13,19 @@
   "soundcloud_url": "https://soundcloud.com/olympiabp/beyond-the-shadow-of-a-doubt-pastor-tito-lyro-1-john-56-13",
   "tags": [
     {
-      "tag": "assurance",
+      "tag": "Assurance",
       "source": "detected"
     },
     {
-      "tag": "incarnation",
+      "tag": "Incarnation",
       "source": "detected"
     },
     {
-      "tag": "glorification",
+      "tag": "Glorification",
       "source": "detected"
     },
     {
-      "tag": "resurrection",
+      "tag": "Resurrection",
       "source": "detected"
     },
     {
@@ -95,7 +95,7 @@
       "source": "detected"
     },
     {
-      "reference": "Heidelberg Catechism Q&A 1",
+      "reference": "Heidelberg Catechism 1",
       "type": "referenced",
       "source": "detected"
     }

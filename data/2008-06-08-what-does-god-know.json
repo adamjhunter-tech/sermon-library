@@ -12,7 +12,7 @@
   ],
   "tags": [
     {
-      "tag": "Divine Attributes",
+      "tag": "Attributes of God",
       "source": "detected"
     },
     {
@@ -21,14 +21,6 @@
     },
     {
       "tag": "Wisdom",
-      "source": "detected"
-    },
-    {
-      "tag": "Theology Proper",
-      "source": "detected"
-    },
-    {
-      "tag": "God's Knowledge",
       "source": "detected"
     }
   ],

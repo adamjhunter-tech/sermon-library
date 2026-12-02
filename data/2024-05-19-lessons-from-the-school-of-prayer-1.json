@@ -12,11 +12,11 @@
   ],
   "tags": [
     {
-      "tag": "Prayer Life",
+      "tag": "Prayer",
       "source": "detected"
     },
     {
-      "tag": "Spiritual Discipline",
+      "tag": "Spiritual Disciplines",
       "source": "detected"
     },
     {
@@ -28,7 +28,7 @@
       "source": "detected"
     },
     {
-      "tag": "Christian Growth",
+      "tag": "Spiritual Growth",
       "source": "detected"
     },
     {

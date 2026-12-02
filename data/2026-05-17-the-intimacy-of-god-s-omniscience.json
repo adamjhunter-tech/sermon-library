@@ -16,23 +16,15 @@
       "source": "detected"
     },
     {
-      "tag": "anxiety",
+      "tag": "Anxiety",
       "source": "detected"
     },
     {
-      "tag": "comfort",
-      "source": "detected"
-    },
-    {
-      "tag": "Divine Knowledge",
+      "tag": "Comfort",
       "source": "detected"
     },
     {
       "tag": "Trust",
-      "source": "detected"
-    },
-    {
-      "tag": "Psalm 139",
       "source": "detected"
     }
   ],

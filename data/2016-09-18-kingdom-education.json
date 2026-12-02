@@ -12,7 +12,7 @@
   ],
   "tags": [
     {
-      "tag": "Parental Responsibility",
+      "tag": "Parenting",
       "source": "detected"
     },
     {
@@ -21,10 +21,6 @@
     },
     {
       "tag": "Discipleship",
-      "source": "detected"
-    },
-    {
-      "tag": "Child Training",
       "source": "detected"
     },
     {

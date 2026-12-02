@@ -12,15 +12,15 @@
   ],
   "tags": [
     {
-      "tag": "resurrection",
+      "tag": "Resurrection",
       "source": "detected"
     },
     {
-      "tag": "gospel",
+      "tag": "Gospel",
       "source": "detected"
     },
     {
-      "tag": "hope",
+      "tag": "Hope",
       "source": "detected"
     },
     {
@@ -28,7 +28,7 @@
       "source": "detected"
     },
     {
-      "tag": "glorification",
+      "tag": "Glorification",
       "source": "detected"
     }
   ],

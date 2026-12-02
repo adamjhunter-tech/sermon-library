@@ -12,7 +12,7 @@
   ],
   "tags": [
     {
-      "tag": "Biblical Wisdom",
+      "tag": "Wisdom",
       "source": "detected"
     },
     {
@@ -25,10 +25,6 @@
     },
     {
       "tag": "Humility",
-      "source": "detected"
-    },
-    {
-      "tag": "James",
       "source": "detected"
     }
   ],

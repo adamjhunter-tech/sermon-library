@@ -16,7 +16,7 @@
       "source": "detected"
     },
     {
-      "tag": "Divine Grace",
+      "tag": "Grace",
       "source": "detected"
     },
     {
@@ -24,11 +24,11 @@
       "source": "detected"
     },
     {
-      "tag": "Human Sinfulness",
+      "tag": "Sin",
       "source": "detected"
     },
     {
-      "tag": "God's Wrath",
+      "tag": "Wrath of God",
       "source": "detected"
     }
   ],

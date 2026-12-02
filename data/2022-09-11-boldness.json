@@ -12,7 +12,7 @@
   ],
   "tags": [
     {
-      "tag": "boldness",
+      "tag": "Boldness",
       "source": "detected"
     },
     {
@@ -20,19 +20,15 @@
       "source": "detected"
     },
     {
-      "tag": "apologetics",
+      "tag": "Apologetics",
       "source": "detected"
     },
     {
-      "tag": "persecution",
+      "tag": "Persecution",
       "source": "detected"
     },
     {
-      "tag": "obedience",
-      "source": "detected"
-    },
-    {
-      "tag": "Psalm 119",
+      "tag": "Obedience",
       "source": "detected"
     }
   ],

@@ -17,23 +17,23 @@
       "source": "detected"
     },
     {
-      "tag": "prayer",
+      "tag": "Prayer",
       "source": "detected"
     },
     {
-      "tag": "suffering",
+      "tag": "Suffering",
       "source": "detected"
     },
     {
-      "tag": "joy",
+      "tag": "Joy",
       "source": "detected"
     },
     {
-      "tag": "repentance",
+      "tag": "Repentance",
       "source": "detected"
     },
     {
-      "tag": "sanctification",
+      "tag": "Sanctification",
       "source": "detected"
     }
   ],

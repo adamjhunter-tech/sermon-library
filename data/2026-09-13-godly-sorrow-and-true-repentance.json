@@ -12,7 +12,7 @@
   ],
   "tags": [
     {
-      "tag": "repentance",
+      "tag": "Repentance",
       "source": "detected"
     },
     {
@@ -20,19 +20,19 @@
       "source": "detected"
     },
     {
-      "tag": "church discipline",
+      "tag": "Church Discipline",
       "source": "detected"
     },
     {
-      "tag": "pastoral care",
+      "tag": "Pastoral Care",
       "source": "detected"
     },
     {
-      "tag": "restoration",
+      "tag": "Restoration",
       "source": "detected"
     },
     {
-      "tag": "sin",
+      "tag": "Sin",
       "source": "detected"
     }
   ],
@@ -63,7 +63,7 @@
       "source": "detected"
     },
     {
-      "reference": "Westminster Confession 30.3",
+      "reference": "Westminster Confession of Faith 30.3",
       "type": "referenced",
       "source": "detected"
     }

@@ -12,7 +12,7 @@
   ],
   "tags": [
     {
-      "tag": "Christian Fellowship",
+      "tag": "Fellowship",
       "source": "detected"
     },
     {
@@ -21,10 +21,6 @@
     },
     {
       "tag": "Church Leadership",
-      "source": "detected"
-    },
-    {
-      "tag": "Philippians",
       "source": "detected"
     },
     {

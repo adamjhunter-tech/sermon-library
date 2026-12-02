@@ -12,11 +12,11 @@
   ],
   "tags": [
     {
-      "tag": "prayer",
+      "tag": "Prayer",
       "source": "detected"
     },
     {
-      "tag": "thanksgiving",
+      "tag": "Gratitude",
       "source": "detected"
     },
     {
@@ -24,11 +24,11 @@
       "source": "detected"
     },
     {
-      "tag": "church unity",
+      "tag": "Church Unity",
       "source": "detected"
     },
     {
-      "tag": "perseverance",
+      "tag": "Perseverance",
       "source": "detected"
     },
     {

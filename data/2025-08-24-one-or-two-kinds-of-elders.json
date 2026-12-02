@@ -12,11 +12,11 @@
   ],
   "tags": [
     {
-      "tag": "church government",
+      "tag": "Church Government",
       "source": "detected"
     },
     {
-      "tag": "Eldership",
+      "tag": "Elders",
       "source": "detected"
     },
     {
@@ -28,11 +28,7 @@
       "source": "detected"
     },
     {
-      "tag": "Teaching Elders",
-      "source": "detected"
-    },
-    {
-      "tag": "Westminster Confession",
+      "tag": "Westminster Confession of Faith",
       "source": "detected"
     },
     {

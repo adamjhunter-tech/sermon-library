@@ -12,11 +12,11 @@
   ],
   "tags": [
     {
-      "tag": "repentance",
+      "tag": "Repentance",
       "source": "detected"
     },
     {
-      "tag": "sanctification",
+      "tag": "Sanctification",
       "source": "detected"
     },
     {
@@ -24,15 +24,15 @@
       "source": "detected"
     },
     {
-      "tag": "conscience",
+      "tag": "Conscience",
       "source": "detected"
     },
     {
-      "tag": "grace",
+      "tag": "Grace",
       "source": "detected"
     },
     {
-      "tag": "Westminster Confession",
+      "tag": "Westminster Confession of Faith",
       "source": "detected"
     }
   ],

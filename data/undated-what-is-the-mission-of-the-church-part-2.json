@@ -13,11 +13,11 @@
   "soundcloud_url": "https://soundcloud.com/user-732503870/what-is-the-mission-of-the-church-2-elder-nick-anderson",
   "tags": [
     {
-      "tag": "missions",
+      "tag": "Missions",
       "source": "detected"
     },
     {
-      "tag": "church",
+      "tag": "Church",
       "source": "detected"
     },
     {
@@ -25,7 +25,7 @@
       "source": "detected"
     },
     {
-      "tag": "discipleship",
+      "tag": "Discipleship",
       "source": "detected"
     }
   ],

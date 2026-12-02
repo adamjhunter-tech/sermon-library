@@ -12,11 +12,11 @@
   ],
   "tags": [
     {
-      "tag": "church government",
+      "tag": "Church Government",
       "source": "detected"
     },
     {
-      "tag": "Plurality of Elders",
+      "tag": "Elders",
       "source": "detected"
     },
     {
@@ -28,11 +28,7 @@
       "source": "detected"
     },
     {
-      "tag": "Eldership",
-      "source": "detected"
-    },
-    {
-      "tag": "submission",
+      "tag": "Submission",
       "source": "detected"
     }
   ],

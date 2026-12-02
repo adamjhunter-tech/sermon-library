@@ -12,7 +12,7 @@
   ],
   "tags": [
     {
-      "tag": "prayer",
+      "tag": "Prayer",
       "source": "detected"
     },
     {
@@ -20,23 +20,19 @@
       "source": "detected"
     },
     {
-      "tag": "intercession",
+      "tag": "Intercession",
       "source": "detected"
     },
     {
-      "tag": "church unity",
+      "tag": "Church Unity",
       "source": "detected"
     },
     {
-      "tag": "Civil Authority",
+      "tag": "Civil Government",
       "source": "detected"
     },
     {
       "tag": "Love for Enemies",
-      "source": "detected"
-    },
-    {
-      "tag": "Trinitarian Prayer",
       "source": "detected"
     }
   ],

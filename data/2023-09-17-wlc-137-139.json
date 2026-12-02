@@ -17,7 +17,7 @@
       "source": "detected"
     },
     {
-      "tag": "marriage",
+      "tag": "Marriage",
       "source": "detected"
     },
     {
@@ -32,12 +32,12 @@
       "source": "detected"
     },
     {
-      "reference": "1 Thess 4:3-8",
+      "reference": "1 Thessalonians 4:3-8",
       "type": "quoted",
       "source": "detected"
     },
     {
-      "reference": "1 Cor 7:2-5",
+      "reference": "1 Corinthians 7:2-5",
       "type": "referenced",
       "source": "detected"
     },
@@ -67,7 +67,7 @@
       "source": "detected"
     },
     {
-      "reference": "1 Tim 2:9-10",
+      "reference": "1 Timothy 2:9-10",
       "type": "referenced",
       "source": "detected"
     },
@@ -77,7 +77,7 @@
       "source": "detected"
     },
     {
-      "reference": "1 Cor 15",
+      "reference": "1 Corinthians 15",
       "type": "referenced",
       "source": "detected"
     }
@@ -111,12 +111,12 @@
         "7. Shunning all occasions of uncleanness and resisting temptations (Prov 5:8; Gen 39)"
       ],
       "scripture": [
-        "1 Thess 4:3-8",
-        "Matt 5:27-29",
-        "1 Cor 7:2-5",
+        "1 Thessalonians 4:3-8",
+        "Matthew 5:27-29",
+        "1 Corinthians 7:2-5",
         "Job 31:1",
-        "1 Tim 2:9-10",
-        "Prov 5:8"
+        "1 Timothy 2:9-10",
+        "Proverbs 5:8"
       ]
     },
     {
@@ -136,8 +136,8 @@
         "All other provocations to or acts of uncleanness in ourselves or others"
       ],
       "scripture": [
-        "Gen 2:24",
-        "Ezek 16:49"
+        "Genesis 2:24",
+        "Ezekiel 16:49"
       ]
     }
   ],

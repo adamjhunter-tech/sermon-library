@@ -12,15 +12,15 @@
   ],
   "tags": [
     {
-      "tag": "prayer",
+      "tag": "Prayer",
       "source": "detected"
     },
     {
-      "tag": "sanctification",
+      "tag": "Sanctification",
       "source": "detected"
     },
     {
-      "tag": "Spiritual Maturity",
+      "tag": "Spiritual Growth",
       "source": "detected"
     },
     {
@@ -28,7 +28,7 @@
       "source": "detected"
     },
     {
-      "tag": "Christian living",
+      "tag": "Christian Living",
       "source": "detected"
     },
     {

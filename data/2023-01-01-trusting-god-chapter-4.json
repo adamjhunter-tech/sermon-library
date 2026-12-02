@@ -28,13 +28,13 @@
       "source": "detected"
     },
     {
-      "tag": "Westminster Confession",
+      "tag": "Westminster Confession of Faith",
       "source": "detected"
     }
   ],
   "scripture_references": [
     {
-      "reference": "Westminster Confession 3:1",
+      "reference": "Westminster Confession of Faith 3:1",
       "type": "quoted",
       "source": "detected"
     }
@@ -63,7 +63,7 @@
         "Distinguishes biblical determinism from naturalistic determinism."
       ],
       "scripture": [
-        "Westminster Confession 3:1"
+        "Westminster Confession of Faith 3:1"
       ]
     }
   ],

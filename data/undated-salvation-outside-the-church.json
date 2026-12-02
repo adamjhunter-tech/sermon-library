@@ -13,15 +13,15 @@
   "soundcloud_url": "https://soundcloud.com/user-732503870/salvation-outside-the-church-elder-andrew-hoy",
   "tags": [
     {
-      "tag": "ecclesiology",
+      "tag": "Ecclesiology",
       "source": "detected"
     },
     {
-      "tag": "church membership",
+      "tag": "Church Membership",
       "source": "detected"
     },
     {
-      "tag": "church history",
+      "tag": "Church History",
       "source": "detected"
     },
     {
@@ -29,11 +29,11 @@
       "source": "detected"
     },
     {
-      "tag": "gospel",
+      "tag": "Gospel",
       "source": "detected"
     },
     {
-      "tag": "sanctification",
+      "tag": "Sanctification",
       "source": "detected"
     }
   ],

@@ -12,19 +12,15 @@
   ],
   "tags": [
     {
-      "tag": "Psalms",
-      "source": "detected"
-    },
-    {
       "tag": "David",
       "source": "detected"
     },
     {
-      "tag": "lament",
+      "tag": "Lament",
       "source": "detected"
     },
     {
-      "tag": "Consequences of Sin",
+      "tag": "Sin",
       "source": "detected"
     },
     {

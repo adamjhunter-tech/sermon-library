@@ -12,7 +12,7 @@
   ],
   "tags": [
     {
-      "tag": "Marriage Theology",
+      "tag": "Marriage",
       "source": "detected"
     },
     {
@@ -20,7 +20,7 @@
       "source": "detected"
     },
     {
-      "tag": "Biblical Sexuality",
+      "tag": "Sexual Ethics",
       "source": "detected"
     },
     {
@@ -28,7 +28,7 @@
       "source": "detected"
     },
     {
-      "tag": "Human Sin",
+      "tag": "Sin",
       "source": "detected"
     }
   ],

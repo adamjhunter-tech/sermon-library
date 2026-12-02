@@ -13,23 +13,23 @@
   "soundcloud_url": "https://soundcloud.com/user-732503870/9-20-23-elder-nick-anderson",
   "tags": [
     {
-      "tag": "suffering",
+      "tag": "Suffering",
       "source": "detected"
     },
     {
-      "tag": "sanctification",
+      "tag": "Sanctification",
       "source": "detected"
     },
     {
-      "tag": "hope",
+      "tag": "Hope",
       "source": "detected"
     },
     {
-      "tag": "providence",
+      "tag": "Providence",
       "source": "detected"
     },
     {
-      "tag": "perseverance of the saints",
+      "tag": "Perseverance of the Saints",
       "source": "detected"
     }
   ],
@@ -70,7 +70,7 @@
       "source": "detected"
     },
     {
-      "reference": "1 Thess 1:6",
+      "reference": "1 Thessalonians 1:6",
       "type": "quoted",
       "source": "detected"
     },
@@ -80,7 +80,7 @@
       "source": "detected"
     },
     {
-      "reference": "1 Cor 10:13",
+      "reference": "1 Corinthians 10:13",
       "type": "quoted",
       "source": "detected"
     },
@@ -150,12 +150,12 @@
       "source": "detected"
     },
     {
-      "reference": "1 Pet 5:6",
+      "reference": "1 Peter 5:6",
       "type": "quoted",
       "source": "detected"
     },
     {
-      "reference": "2 Cor 1:4",
+      "reference": "2 Corinthians 1:4",
       "type": "referenced",
       "source": "detected"
     },
@@ -170,12 +170,12 @@
       "source": "detected"
     },
     {
-      "reference": "2 Thess 3:5",
+      "reference": "2 Thessalonians 3:5",
       "type": "referenced",
       "source": "detected"
     },
     {
-      "reference": "2 Pet 1:5-7",
+      "reference": "2 Peter 1:5-7",
       "type": "referenced",
       "source": "detected"
     },
@@ -199,7 +199,7 @@
         "Patience is not gritting your teeth — it is strength in God (Ps 84:5)"
       ],
       "scripture": [
-        "Ps 84:5"
+        "Psalm 84:5"
       ]
     },
     {
@@ -211,12 +211,12 @@
         "4. Steadfastness/perseverance: not quitting halfway through the race (Heb 12:1)"
       ],
       "scripture": [
-        "Matt 16:24",
-        "Ps 62:1",
-        "Lam 3:27-29",
-        "Col 1:11",
-        "1 Thess 1:6",
-        "Heb 12:1"
+        "Matthew 16:24",
+        "Psalm 62:1",
+        "Lamentations 3:27-29",
+        "Colossians 1:11",
+        "1 Thessalonians 1:6",
+        "Hebrews 12:1"
       ]
     },
     {
@@ -228,11 +228,11 @@
         "Jesus is the greatest example: 'for the joy set before him he endured the cross' (Heb 12:2)"
       ],
       "scripture": [
-        "Rom 8:25",
-        "1 Cor 10:13",
-        "Heb 12:10-11",
-        "Rev 7:14",
-        "Heb 12:2"
+        "Romans 8:25",
+        "1 Corinthians 10:13",
+        "Hebrews 12:10-11",
+        "Revelation 7:14",
+        "Hebrews 12:2"
       ]
     },
     {
@@ -245,7 +245,7 @@
         "Affliction equips us to help others, to be an example to believers, and to lead unbelievers to Christ"
       ],
       "scripture": [
-        "Rom 15"
+        "Romans 15"
       ]
     },
     {
@@ -259,11 +259,11 @@
         "Impatience makes us unfit for service; may even prolong our suffering"
       ],
       "scripture": [
-        "Is 49:14",
-        "Ps 77:7-9",
+        "Isaiah 49:14",
+        "Psalm 77:7-9",
         "Jonah 4:8",
         "Job 6:8-9",
-        "Ps 73",
+        "Psalm 73",
         "Job 9:4"
       ]
     },
@@ -278,11 +278,11 @@
       ],
       "scripture": [
         "James 1:4",
-        "Heb 10:36",
-        "1 Pet 5:6",
+        "Hebrews 10:36",
+        "1 Peter 5:6",
         "Micah 7:9",
-        "Ps 119:71",
-        "Is 53:7"
+        "Psalm 119:71",
+        "Isaiah 53:7"
       ]
     }
   ],

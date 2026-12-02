@@ -21,15 +21,15 @@
       "source": "detected"
     },
     {
-      "tag": "family",
+      "tag": "Family",
       "source": "detected"
     },
     {
-      "tag": "obedience",
+      "tag": "Obedience",
       "source": "detected"
     },
     {
-      "tag": "love",
+      "tag": "Love",
       "source": "detected"
     }
   ],

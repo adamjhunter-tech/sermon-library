@@ -16,7 +16,7 @@
       "source": "detected"
     },
     {
-      "tag": "prayer",
+      "tag": "Prayer",
       "source": "detected"
     },
     {
@@ -32,7 +32,7 @@
       "source": "detected"
     },
     {
-      "tag": "intercession",
+      "tag": "Intercession",
       "source": "detected"
     }
   ],

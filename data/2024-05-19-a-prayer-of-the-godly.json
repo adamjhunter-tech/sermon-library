@@ -12,10 +12,6 @@
   ],
   "tags": [
     {
-      "tag": "Psalm 12",
-      "source": "detected"
-    },
-    {
       "tag": "Spiritual Despair",
       "source": "detected"
     },
@@ -28,11 +24,11 @@
       "source": "detected"
     },
     {
-      "tag": "Biblical Worldview",
+      "tag": "Christian Worldview",
       "source": "detected"
     },
     {
-      "tag": "Prayer of Deliverance",
+      "tag": "Prayer",
       "source": "detected"
     }
   ],

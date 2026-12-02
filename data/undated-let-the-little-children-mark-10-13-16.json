@@ -13,27 +13,27 @@
   "soundcloud_url": "https://soundcloud.com/olympiabp/let-the-little-children-mark",
   "tags": [
     {
-      "tag": "family",
+      "tag": "Family",
       "source": "detected"
     },
     {
-      "tag": "worship",
+      "tag": "Worship",
       "source": "detected"
     },
     {
-      "tag": "covenant",
+      "tag": "Covenant",
       "source": "detected"
     },
     {
-      "tag": "parenting",
+      "tag": "Parenting",
       "source": "detected"
     },
     {
-      "tag": "ecclesiology",
+      "tag": "Ecclesiology",
       "source": "detected"
     },
     {
-      "tag": "baptism",
+      "tag": "Baptism",
       "source": "detected"
     },
     {
@@ -41,11 +41,11 @@
       "source": "detected"
     },
     {
-      "tag": "regeneration",
+      "tag": "Regeneration",
       "source": "detected"
     },
     {
-      "tag": "preaching",
+      "tag": "Preaching",
       "source": "detected"
     }
   ],

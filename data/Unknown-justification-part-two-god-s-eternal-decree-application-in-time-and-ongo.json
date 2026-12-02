@@ -106,7 +106,7 @@
   ],
   "tags": [
     {
-      "tag": "justification",
+      "tag": "Justification",
       "source": "detected"
     },
     {
@@ -114,15 +114,15 @@
       "source": "detected"
     },
     {
-      "tag": "sanctification",
+      "tag": "Sanctification",
       "source": "detected"
     },
     {
-      "tag": "grace",
+      "tag": "Grace",
       "source": "detected"
     },
     {
-      "tag": "faith",
+      "tag": "Faith",
       "source": "detected"
     }
   ],

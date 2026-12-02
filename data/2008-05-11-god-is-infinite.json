@@ -12,7 +12,7 @@
   ],
   "tags": [
     {
-      "tag": "Divine Attributes",
+      "tag": "Attributes of God",
       "source": "detected"
     },
     {
@@ -25,10 +25,6 @@
     },
     {
       "tag": "Theology",
-      "source": "detected"
-    },
-    {
-      "tag": "God's Nature",
       "source": "detected"
     }
   ],

@@ -13,7 +13,7 @@
   "soundcloud_url": "https://soundcloud.com/olympiabp/no-greater-gain-pastor-henry",
   "tags": [
     {
-      "tag": "justification",
+      "tag": "Justification",
       "source": "detected"
     },
     {
@@ -21,19 +21,19 @@
       "source": "detected"
     },
     {
-      "tag": "gospel",
+      "tag": "Gospel",
       "source": "detected"
     },
     {
-      "tag": "sanctification",
+      "tag": "Sanctification",
       "source": "detected"
     },
     {
-      "tag": "assurance",
+      "tag": "Assurance",
       "source": "detected"
     },
     {
-      "tag": "faith",
+      "tag": "Faith",
       "source": "detected"
     }
   ],

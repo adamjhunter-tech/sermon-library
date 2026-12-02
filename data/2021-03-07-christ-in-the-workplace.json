@@ -12,7 +12,7 @@
   ],
   "tags": [
     {
-      "tag": "Work Ethic",
+      "tag": "Vocation",
       "source": "detected"
     },
     {
@@ -20,11 +20,7 @@
       "source": "detected"
     },
     {
-      "tag": "lordship of Christ",
-      "source": "detected"
-    },
-    {
-      "tag": "Ephesians 6",
+      "tag": "Lordship of Christ",
       "source": "detected"
     },
     {
@@ -32,7 +28,7 @@
       "source": "detected"
     },
     {
-      "tag": "social justice",
+      "tag": "Social Justice",
       "source": "detected"
     }
   ],

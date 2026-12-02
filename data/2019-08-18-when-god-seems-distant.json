@@ -12,7 +12,7 @@
   ],
   "tags": [
     {
-      "tag": "Divine Providence",
+      "tag": "Providence",
       "source": "detected"
     },
     {
@@ -25,10 +25,6 @@
     },
     {
       "tag": "Trust in God",
-      "source": "detected"
-    },
-    {
-      "tag": "Psalm 13",
       "source": "detected"
     }
   ],

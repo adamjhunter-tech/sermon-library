@@ -12,11 +12,11 @@
   ],
   "tags": [
     {
-      "tag": "Christian Service",
+      "tag": "Service",
       "source": "detected"
     },
     {
-      "tag": "persecution",
+      "tag": "Persecution",
       "source": "detected"
     },
     {
@@ -24,7 +24,7 @@
       "source": "detected"
     },
     {
-      "tag": "faithfulness",
+      "tag": "Faithfulness",
       "source": "detected"
     },
     {
@@ -32,7 +32,7 @@
       "source": "detected"
     },
     {
-      "tag": "encouragement",
+      "tag": "Encouragement",
       "source": "detected"
     }
   ],

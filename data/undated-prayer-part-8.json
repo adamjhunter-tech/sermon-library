@@ -13,7 +13,7 @@
   "soundcloud_url": null,
   "tags": [
     {
-      "tag": "prayer",
+      "tag": "Prayer",
       "source": "detected"
     },
     {
@@ -21,15 +21,15 @@
       "source": "detected"
     },
     {
-      "tag": "adoption",
+      "tag": "Adoption",
       "source": "detected"
     },
     {
-      "tag": "worship",
+      "tag": "Worship",
       "source": "detected"
     },
     {
-      "tag": "glorification",
+      "tag": "Glorification",
       "source": "detected"
     }
   ],

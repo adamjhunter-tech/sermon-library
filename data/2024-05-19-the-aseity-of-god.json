@@ -16,23 +16,19 @@
       "source": "detected"
     },
     {
-      "tag": "anxiety",
+      "tag": "Anxiety",
       "source": "detected"
     },
     {
-      "tag": "Self-Existence",
+      "tag": "Attributes of God",
       "source": "detected"
     },
     {
-      "tag": "Divine Attributes",
+      "tag": "Sanctification",
       "source": "detected"
     },
     {
-      "tag": "sanctification",
-      "source": "detected"
-    },
-    {
-      "tag": "trust in God",
+      "tag": "Trust in God",
       "source": "detected"
     }
   ],
