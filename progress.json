@@ -1,9 +1,23 @@
 {
-  "generated": "2026-12-01 04:21",
-  "total": 739,
-  "done": 738,
-  "remaining": 1,
+  "generated": "2026-12-08 03:19",
+  "total": 741,
+  "done": 741,
+  "remaining": 0,
   "episodes": [
+    {
+      "title": "Sunday School 12/06/26",
+      "date": "2026-12-06",
+      "feed": "Lessons",
+      "link": "https://soundcloud.com/user-732503870/sunday-school-12-06-26",
+      "done": true
+    },
+    {
+      "title": "Psalm 137 (Pastor Tito Lyro)",
+      "date": "2026-12-06",
+      "feed": "Sermons",
+      "link": "https://soundcloud.com/olympiabp/12-0602026-sunday-service",
+      "done": true
+    },
     {
       "title": "The Reliability of the Bible: The Resurrection (Pastor Tito Lyro)",
       "date": "2026-11-29",
@@ -37,7 +51,7 @@
       "date": "2026-11-29",
       "feed": "Sermons",
       "link": "https://soundcloud.com/olympiabp/2-corinthians-12-7-10-the",
-      "done": false
+      "done": true
     },
     {
       "title": "The Reliability of the Bible: Prophecy Fulfilled (Pastor Tito Lyro)",
