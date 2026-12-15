@@ -1,9 +1,30 @@
 {
-  "generated": "2026-12-08 03:19",
-  "total": 741,
-  "done": 741,
+  "generated": "2026-12-15 11:06",
+  "total": 744,
+  "done": 744,
   "remaining": 0,
   "episodes": [
+    {
+      "title": "Singing: Part Two (Pastor Tito Lyro)",
+      "date": "2026-12-13",
+      "feed": "Lessons",
+      "link": "https://soundcloud.com/user-732503870/singing-part-two-pastor-tito",
+      "done": true
+    },
+    {
+      "title": "2 Corinthians 13:1-4 Weakness and Power in Christ (Mr. Steve Thomas)",
+      "date": "2026-12-13",
+      "feed": "Sermons",
+      "link": "https://soundcloud.com/olympiabp/2-corinthians-13-1-4-weakness",
+      "done": true
+    },
+    {
+      "title": "2 Samuel 7:1-16 A Kingdom That Cannot Fall (Pastor Tito Lyro)",
+      "date": "2026-12-13",
+      "feed": "Sermons",
+      "link": "https://soundcloud.com/olympiabp/2-samuel-7-1-16-a-kingdom-that",
+      "done": true
+    },
     {
       "title": "Sunday School 12/06/26",
       "date": "2026-12-06",
