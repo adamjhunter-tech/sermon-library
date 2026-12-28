@@ -1,11 +1,39 @@
 {
-  "generated": "2026-12-21 21:53",
-  "total": 744,
-  "done": 744,
+  "generated": "2026-12-28 23:39",
+  "total": 748,
+  "done": 748,
   "remaining": 0,
   "episodes": [
     {
-      "title": "Singing: Part Two (Pastor Tito Lyro)",
+      "title": "How Should We Sing: Part III (Pastor Tito Lyro)",
+      "date": "2026-12-27",
+      "feed": "Lessons",
+      "link": "https://soundcloud.com/user-732503870/how-should-we-worship-part-iii",
+      "done": true
+    },
+    {
+      "title": "Afternoon Sermon (Pastor Tito Lyro)",
+      "date": "2026-12-27",
+      "feed": "Sermons",
+      "link": "https://soundcloud.com/olympiabp/afternoon-sermon-pastor-tito",
+      "done": true
+    },
+    {
+      "title": "The Day of The Lord (Pastor Tito Lyro)",
+      "date": "2026-12-27",
+      "feed": "Sermons",
+      "link": "https://soundcloud.com/olympiabp/the-day-of-the-lord-pastor",
+      "done": true
+    },
+    {
+      "title": "Worship Service 12/20/26",
+      "date": "2026-12-27",
+      "feed": "Sermons",
+      "link": "https://soundcloud.com/olympiabp/worship-service-12-20-26",
+      "done": true
+    },
+    {
+      "title": "How Should We Sing: Part II (Pastor Tito Lyro)",
       "date": "2026-12-13",
       "feed": "Lessons",
       "link": "https://soundcloud.com/user-732503870/singing-part-two-pastor-tito",
@@ -26,7 +54,7 @@
       "done": true
     },
     {
-      "title": "Sunday School 12/06/26",
+      "title": "How Should We Sing: Part I (Pastor Tito Lyro)",
       "date": "2026-12-06",
       "feed": "Lessons",
       "link": "https://soundcloud.com/user-732503870/sunday-school-12-06-26",
